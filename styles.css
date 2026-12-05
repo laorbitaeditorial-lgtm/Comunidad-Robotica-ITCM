@@ -160,3 +160,43 @@ footer {
     transform: scale(1.2);
 
 }
+
+/* =========================
+   DISEÑO PARA CELULARES
+========================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px 10px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .logo h2 {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    section {
+        padding: 60px 8%;
+    }
+
+}
