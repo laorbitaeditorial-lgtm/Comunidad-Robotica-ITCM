@@ -13,7 +13,11 @@ body {
 header {
     background: #0f172a;
     color: white;
-    padding: 20px;
+    padding: 15px 40px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .container {
@@ -30,8 +34,13 @@ header {
 }
 
 .logo img {
-    width: 55px;
+    width: 40px;
     height: auto;
+    transition: 0.3s;
+}
+
+.logo img:hover {
+    transform: rotate(10deg) scale(1.1);
 }
 
 .logo h2 {
@@ -42,6 +51,11 @@ nav a {
     color: white;
     text-decoration: none;
     margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00c2ff;
 }
 
 .hero {
