@@ -20,8 +20,22 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
+.logo img {
+    width: 55px;
+    height: auto;
+}
+
+.logo h2 {
+    margin: 0;
+}
+    
 nav a {
     color: white;
     text-decoration: none;
