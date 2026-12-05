@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -126,5 +130,3 @@ footer {
     text-align: center;
     padding: 30px;
 }
-/* actualización */
-/* actualización */
