@@ -303,6 +303,9 @@ strong {
 }
 
 .mapa iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
     display: block;
 }
 
@@ -352,6 +355,10 @@ strong {
     .nosotros {
     flex-direction: column;
     text-align: center;
-}
+    }
+    
+.mapa iframe {
+    height: 300px;
+    }
     
 }
