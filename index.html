@@ -26,6 +26,10 @@
     <h2>Comunidad Robótica ITCM</h2>
 </a>
 
+    <button class="menu-toggle">
+    <i class="fas fa-bars"></i>
+    </button>
+           
     <nav>
                 <a href="#nosotros">Nosotros</a>
                 <a href="#areas">Áreas</a>
@@ -214,7 +218,17 @@
         © 2026 Comunidad Robótica ITCM
     </p>
 </footer>
-    
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+
+menuToggle.addEventListener('click', () => {
+
+    nav.classList.toggle('active');
+});
+</script>
+  
 </body>
 
 </html>
