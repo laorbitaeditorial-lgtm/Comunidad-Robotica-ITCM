@@ -65,7 +65,7 @@ nav a:hover {
 }
 
 .hero {
-    height: 80vh;
+    min-height: 80vh;
     background:
         linear-gradient(
             rgba(0, 0, 0, 0.55),
@@ -346,50 +346,127 @@ strong {
 
 @media (max-width: 768px) {
 
-    .container {
+    header{
+        padding: 15px 20px;
+    }
+
+    .container{
         flex-direction: column;
         gap: 15px;
     }
 
-    nav {
-        display: flex;
-        flex-wrap: wrap;
+    .logo{
         justify-content: center;
     }
 
-    nav a {
-        margin: 5px 10px;
+    .logo img{
+        width: 45px;
     }
 
-    .hero h1 {
-        font-size: 2rem;
-    }
-
-    .hero p {
-        font-size: 1rem;
-    }
-
-    .logo h2 {
-        font-size: 1.2rem;
+    .logo h2{
+        font-size: 1.4rem;
         text-align: center;
     }
 
-    section {
-        padding: 60px 8%;
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
     }
 
-    .hero {
-        background-position: center center;
-        min-height: 100vh;
-        padding: 20px;
+    nav a{
+        margin:0;
+        font-size:1rem;
     }
-    .nosotros {
-    flex-direction: column;
-    text-align: center;
+
+    .hero{
+        min-height:auto;
+        padding-top:60px;
+        padding-bottom:60px;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+
+        gap:30px;
     }
-    
-.mapa iframe {
-    height: 300px;
+
+    .hero-content{
+        max-width:100%;
+        text-align:center;
     }
-    
+
+    .hero h1{
+        font-size:2.3rem;
+        line-height:1.2;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        font-size:1.1rem;
+        margin-bottom:20px;
+    }
+
+    .hero-cards{
+
+        width:100%;
+
+        display:flex;
+        overflow-x:auto;
+        gap:15px;
+        padding:10px;
+        scroll-snap-type:x mandatory;
+        -webkit-overflow-scrolling:touch;
+    }
+
+    .hero-cards::-webkit-scrollbar{
+        display:none;
+    }
+
+    .hero-card{
+
+        min-width:220px;
+        max-width:220px;
+        flex-shrink:0;
+        scroll-snap-align:center;
+    }
+
+    .hero-card img{
+        height:120px;
+    }
+
+    section{
+        padding:60px 8%;
+    }
+
+    section h2{
+        font-size:2rem;
+    }
+
+    .nosotros{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .nosotros-texto p{
+        text-align:left;
+    }
+
+    .nosotros-imagen img{
+        max-width:100%;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .mapa iframe{
+        height:300px;
+    }
+
+    .redes a{
+        font-size:30px;
+    }
+
 }
