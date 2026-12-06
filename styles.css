@@ -135,33 +135,21 @@ footer {
 }
 
 .redes {
-
     display: flex;
-
     justify-content: center;
-
     gap: 30px;
-
     margin-top: 20px;
-
 }
 
 .redes a {
-
     color: #0f172a;
-
     font-size: 40px;
-
     transition: all 0.3s ease;
-
 }
 
 .redes a:hover {
-
     color: #0057d9;
-
     transform: scale(1.2);
-
 }
 
 .card {
@@ -199,9 +187,7 @@ footer {
 }
 
 .card p {
-
     padding: 0 20px 20px;
-
 }
 
 .nosotros {
