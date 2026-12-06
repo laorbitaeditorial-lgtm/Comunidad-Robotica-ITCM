@@ -225,4 +225,12 @@ footer {
         padding: 60px 8%;
     }
 
+    @media (max-width: 768px) {
+    .hero {
+        background-position: center center;
+        min-height: 100vh;
+        padding: 20px;
+    }
+    }
+
 }
