@@ -196,7 +196,12 @@ footer {
 
 .nosotros-texto {
     flex: 1;
+}
+
+.nosotros-texto p {
+
     text-align: justify;
+
 }
 
 .nosotros-imagen {
