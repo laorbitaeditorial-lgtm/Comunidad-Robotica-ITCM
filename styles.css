@@ -168,6 +168,7 @@ footer {
     background: white;
     border-radius: 10px;
     overflow: hidden;
+    transition: all 0.3s ease;
     box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
@@ -181,7 +182,20 @@ footer {
 .card h3 {
 
     padding: 15px 20px 10px;
+    font-size: 1.5rem;
+    color: #0f172a;
+    margin-bottom: 15px;
 
+}
+
+.card h3::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 4px;
+    background: #0057d9;
+    margin-top: 8px;
+    border-radius: 5px;
 }
 
 .card p {
@@ -244,6 +258,31 @@ strong {
     margin-bottom: 10px;
     text-transform: uppercase;
 }
+
+#areas {
+    background: linear-gradient(
+        to bottom,
+        #f4f6f9,
+        #eef4ff
+    );
+}
+
+#areas h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 5px;
+    background: #0057d9;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
 
 /* =========================
    DISEÑO PARA CELULARES
