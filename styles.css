@@ -379,7 +379,7 @@ strong {
     }
 
     nav.active{
-    display:flex;
+    display:flex !important;
     }
 
     nav a{
