@@ -9,7 +9,7 @@ html {
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family:'Montserrat', sans-serif;
     color: #1f2937;
     background: #f4f6f9;
 }
@@ -85,14 +85,30 @@ nav a:hover {
     padding: 40px 20px;
 }
 
-.hero h1 {
-    font-size: 3rem;
-    margin-bottom: 20px;
+.hero h1{
+    font-family: 'Orbitron', sans-serif;
+    font-size:4rem;
+    font-weight:800;
+    letter-spacing:-2px;
+    text-shadow:0 4px 20px rgba(0,0,0,0.4);
 }
 
-.hero p {
-    max-width: 700px;
-    margin-bottom: 25px;
+.hero h1::after{
+    content:"";
+    display:block;
+    width:120px;
+    height:5px;
+    background:white;
+    margin:20px auto 0;
+    border-radius:10px;
+}
+
+.hero p{
+    margin-top:25px;
+    font-size:1.3rem;
+    font-style:italic;
+    letter-spacing:1px;
+    color:rgba(255,255,255,.95);
 }
 
 .hero-content {
