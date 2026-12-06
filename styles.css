@@ -187,6 +187,30 @@ footer {
 
 }
 
+.nosotros {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.nosotros-texto {
+    flex: 1;
+}
+
+.nosotros-imagen {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nosotros-imagen img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
 /* =========================
    DISEÑO PARA CELULARES
 ========================= */
@@ -225,12 +249,14 @@ footer {
         padding: 60px 8%;
     }
 
-    @media (max-width: 768px) {
     .hero {
         background-position: center center;
         min-height: 100vh;
         padding: 20px;
     }
-    }
-
+    .nosotros {
+    flex-direction: column;
+    text-align: center;
+}
+    
 }
