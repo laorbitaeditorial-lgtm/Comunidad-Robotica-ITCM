@@ -348,12 +348,14 @@ strong {
     }
 
     .container{
-        flex-direction: column;
-        gap: 15px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
     }
 
     .logo{
-        justify-content: center;
+        flex:1;
     }
 
     .logo img{
@@ -367,6 +369,8 @@ strong {
 
     .menu-toggle{
     display:block;
+    margin-left:auto;
+
     }
 
     nav{
