@@ -289,6 +289,23 @@ strong {
     margin-bottom: 30px;
 }
 
+.ubicacion-texto {
+    max-width: 800px;
+    font-size: 1.1rem;
+    color: #475569;
+    margin-bottom: 30px;
+}
+
+.mapa {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.mapa iframe {
+    display: block;
+}
+
 /* =========================
    DISEÑO PARA CELULARES
 ========================= */
