@@ -118,15 +118,6 @@ nav a:hover {
     }
 }
 
-.btn {
-    background: white;
-    color: #0057d9;
-    text-decoration: none;
-    padding: 12px 24px;
-    border-radius: 8px;
-    font-weight: bold;
-}
-
 section {
     padding: 80px 10%;
 }
