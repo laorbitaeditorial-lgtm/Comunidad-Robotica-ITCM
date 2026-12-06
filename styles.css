@@ -370,7 +370,7 @@ strong {
     }
 
     nav{
-    display:none;
+    display:none !important;
     width:100%;
     flex-direction:column;
     align-items:center;
