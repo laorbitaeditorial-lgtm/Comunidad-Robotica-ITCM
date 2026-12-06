@@ -44,33 +44,6 @@
                 Conócenos
             </a> 
         </div>
-
-        <div class="hero-slider">
-
-    <div class="slide active">
-        <img src="assets/Taller.jpeg" alt="Robótica">
-        <h3>Robótica</h3>
-        <p>Diseñamos y construimos robots para aprender y competir.</p>
-    </div>
-
-    <div class="slide">
-        <img src="assets/Club.jpeg" alt="Programación">
-        <h3>Programación</h3>
-        <p>Desarrollamos software y soluciones tecnológicas.</p>
-    </div>
-
-    <div class="slide">
-        <img src="assets/Difusion.jpeg" alt="Electrónica">
-        <h3>Electrónica</h3>
-        <p>Trabajamos con sensores, circuitos y sistemas embebidos.</p>
-    </div>
-
-    <div class="slide">
-        <img src="assets/Nosotros.jpeg" alt="Eventos">
-        <h3>Eventos</h3>
-        <p>Participamos en talleres, proyectos y competencias.</p>
-    </div>
-</div>
         
     </section>
 
@@ -240,21 +213,6 @@
         © 2026 Comunidad Robótica ITCM
     </p>
 </footer>
-
-<script>
-const slides = document.querySelectorAll('.slide');
-let currentSlide = 0;
-setInterval(() => {
-    slides[currentSlide].classList.remove('active');
-    currentSlide++;
-    if(currentSlide >= slides.length){
-        currentSlide = 0;
-    }
-
-    slides[currentSlide].classList.add('active');
-},4000);
-
-</script>
     
 </body>
 
